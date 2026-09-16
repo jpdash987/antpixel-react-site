@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 
-const ASSETS = "/assets/";
+const ASSETS = `${import.meta.env.BASE_URL}assets/`;
 
 const services = [
   {
@@ -360,6 +360,7 @@ function App() {
           <a href="#clients">Clients</a>
           <a href="#approach">Approach</a>
           <a href="#contact">Contact</a>
+          <a href="https://antpixel-tracker.antpixel-studio.workers.dev/admin">Admin</a>
           <a className="pill primary" href="#contact" onClick={() => handlePillClick("Let's build - scroll down")}>
             Start a project
           </a>
